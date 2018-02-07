@@ -6,11 +6,6 @@
 | [BreadcrumbItem](https://github.com/carbon-design-system/carbon-components-react/tree/master/src/components/BreadcrumbItem) |  |  |  |  |
 | [Button](https://github.com/carbon-design-system/carbon-components-react/tree/master/src/components/Button) |  |  |  |  |
 | [Card](https://github.com/carbon-design-system/carbon-components-react/tree/master/src/components/Card) |  |  |  |  |
-| [CardActionItem](https://github.com/carbon-design-system/carbon-components-react/tree/master/src/components/CardActionItem) |  |  |  |  |
-| [CardActions](https://github.com/carbon-design-system/carbon-components-react/tree/master/src/components/CardActions) |  |  |  |  |
-| [CardContent](https://github.com/carbon-design-system/carbon-components-react/tree/master/src/components/CardContent) |  |  |  |  |
-| [CardFooter](https://github.com/carbon-design-system/carbon-components-react/tree/master/src/components/CardFooter) |  |  |  |  |
-| [CardStatus](https://github.com/carbon-design-system/carbon-components-react/tree/master/src/components/CardStatus) |  |  |  |  |
 | [Checkbox](https://github.com/carbon-design-system/carbon-components-react/tree/master/src/components/Checkbox) |  |  |  |  |
 | [CodeSnippet](https://github.com/carbon-design-system/carbon-components-react/tree/master/src/components/CodeSnippet) |  |  |  |  |
 | [ComboBox](https://github.com/carbon-design-system/carbon-components-react/tree/master/src/components/ComboBox) |  |  |  |  |
@@ -19,13 +14,9 @@
 | [CopyButton](https://github.com/carbon-design-system/carbon-components-react/tree/master/src/components/CopyButton) |  |  |  |  |
 | [DangerButton](https://github.com/carbon-design-system/carbon-components-react/tree/master/src/components/DangerButton) |  |  |  |  |
 | [DataTable](https://github.com/carbon-design-system/carbon-components-react/tree/master/src/components/DataTable) |  |  |  |  |
-| [DataTableData](https://github.com/carbon-design-system/carbon-components-react/tree/master/src/components/DataTableData) |  |  |  |  |
-| [DataTableRow](https://github.com/carbon-design-system/carbon-components-react/tree/master/src/components/DataTableRow) |  |  |  |  |
 | [DatePicker](https://github.com/carbon-design-system/carbon-components-react/tree/master/src/components/DatePicker) |  |  |  |  |
-| [DatePickerInput](https://github.com/carbon-design-system/carbon-components-react/tree/master/src/components/DatePickerInput) |  |  |  |  |
 | [DetailPageHeader](https://github.com/carbon-design-system/carbon-components-react/tree/master/src/components/DetailPageHeader) |  |  |  |  |
 | [Dropdown](https://github.com/carbon-design-system/carbon-components-react/tree/master/src/components/Dropdown) |  |  |  |  |
-| [DropdownItem](https://github.com/carbon-design-system/carbon-components-react/tree/master/src/components/DropdownItem) |  |  |  |  |
 | [DropdownV2](https://github.com/carbon-design-system/carbon-components-react/tree/master/src/components/DropdownV2) |  |  |  |  |
 | [FileUploader](https://github.com/carbon-design-system/carbon-components-react/tree/master/src/components/FileUploader) |  |  |  |  |
 | [Footer](https://github.com/carbon-design-system/carbon-components-react/tree/master/src/components/Footer) |  |  |  |  |
@@ -36,8 +27,6 @@
 | [Icon](https://github.com/carbon-design-system/carbon-components-react/tree/master/src/components/Icon) |  |  |  |  |
 | [InlineCheckbox](https://github.com/carbon-design-system/carbon-components-react/tree/master/src/components/InlineCheckbox) |  |  |  |  |
 | [InteriorLeftNav](https://github.com/carbon-design-system/carbon-components-react/tree/master/src/components/InteriorLeftNav) |  |  |  |  |
-| [InteriorLeftNavItem](https://github.com/carbon-design-system/carbon-components-react/tree/master/src/components/InteriorLeftNavItem) |  |  |  |  |
-| [InteriorLeftNavList](https://github.com/carbon-design-system/carbon-components-react/tree/master/src/components/InteriorLeftNavList) |  |  |  |  |
 | [Link](https://github.com/carbon-design-system/carbon-components-react/tree/master/src/components/Link) |  |  |  |  |
 | [ListBox](https://github.com/carbon-design-system/carbon-components-react/tree/master/src/components/ListBox) |  |  |  |  |
 | [ListItem](https://github.com/carbon-design-system/carbon-components-react/tree/master/src/components/ListItem) |  |  |  |  |
