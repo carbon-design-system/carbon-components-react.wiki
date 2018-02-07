@@ -1,4 +1,5 @@
 | Component | Accessibility | Internationalization | Docs | Style |
+|:----------|:-------------:|:--------------------:|:----:|:-----:|
 | [Accordion](https://github.com/carbon-design-system/carbon-components-react/tree/master/src/components/Accordion) |  |  |  |  |
 | [AccordionItem](https://github.com/carbon-design-system/carbon-components-react/tree/master/src/components/AccordionItem) |  |  |  |  |
 | [Breadcrumb](https://github.com/carbon-design-system/carbon-components-react/tree/master/src/components/Breadcrumb) |  |  |  |  |
